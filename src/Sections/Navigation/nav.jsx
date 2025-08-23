@@ -15,7 +15,7 @@ export default function Nav() {
         opacity: 1,
         transition: { duration: 1, delay: 0.4 },
       }}
-      className="text-white justify-between items-center flex w-[70%] sticky rounded p-5 backdrop-blur-[8px] brightness-[0.5] bg-gray-150 flex-wrap z-10 rounded-3xl"
+      className="text-white justify-between items-center flex w-[70%] sticky rounded p-5 backdrop-blur-[8px] brightness-[0.5] bg-gray-150 flex-wrap z-10 rounded-3xl top-[1rem]"
     >
       <div className="">
         <h1
