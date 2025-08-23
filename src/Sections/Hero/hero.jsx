@@ -42,7 +42,7 @@ export default function Hero({ Scale, Opacity }) {
           opacity: 1,
           transition: { duration: 1, delay: 0.6 },
         }}
-        className="bg-[url(../../public/myImg.png)] h-[12rem] w-auto bg-no-repeat bg-contain bg-center flex items-end justify-center"
+        className="bg-[url(../../public/me.png)] h-[12rem] w-auto bg-no-repeat bg-contain bg-center flex items-end justify-center"
       >
         <div className="img_label text-amber-400 font-semibold text-xl p-3 rounded-4xl shadow backdrop-sepia-[.25] flex flex-wrap items-center bg-white/30 backdrop-sepia-50">
           Software Developer
