@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { motion } from "framer-motion";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
 import { HiOutlineMenuAlt4 } from "react-icons/hi";
 import { MdClose } from "react-icons/md";
@@ -8,7 +9,14 @@ export default function Nav() {
   const [isMenuActive, setMenuActive] = useState(false);
 
   return (
-    <nav className="text-white justify-between items-center flex w-[70%] sticky top-[1rem] rounded p-5 backdrop-blur-[8px] brightness-[0.5] bg-gray-150 flex-wrap z-10 rounded-3xl">
+    <motion.nav
+      initial={{ opacity: 0 }}
+      whileInView={{
+        opacity: 1,
+        transition: { duration: 1, delay: 0.4 },
+      }}
+      className="text-white justify-between items-center flex w-[70%] sticky rounded p-5 backdrop-blur-[8px] brightness-[0.5] bg-gray-150 flex-wrap z-10 rounded-3xl"
+    >
       <div className="">
         <h1
           className="logoName bold text-4xl"
@@ -87,6 +95,6 @@ top-0 `}
           </a>
         </li>
       </ul>
-    </nav>
+    </motion.nav>
   );
 }

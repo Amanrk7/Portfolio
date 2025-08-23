@@ -34,7 +34,7 @@ function App() {
               <AnimatedCanvas />
 
               {/* Background grid */}
-              <div className="fixed top-0 w-full h-screen pointer-events-none z-[1] left-[calc(50.00000000000002% - 100% / 2)]">
+              <div className="fixed top-0 w-full h-screen pointer-events-none z-[1] left-0">
                 <div className="bg-[url(/public/bG.jpg)] bg-repeat opacity-[.075] h-full w-full bg-size-[128px]"></div>
               </div>
               {/* <div className="flex-none h-screen left-[calc(50.00000000000002% - 100% / 2)] fixed top-0 w-full">

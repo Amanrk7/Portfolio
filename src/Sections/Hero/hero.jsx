@@ -36,15 +36,29 @@ export default function Hero({ Scale, Opacity }) {
       style={{ scale: Scale, opacity: Opacity }}
     >
       {/* Image badge */}
-      <div className="bg-[url(../../public/myImg.png)] h-[12rem] w-auto bg-no-repeat bg-contain bg-center flex items-end justify-center">
+      <motion.div
+        initial={{ opacity: 0 }}
+        whileInView={{
+          opacity: 1,
+          transition: { duration: 1, delay: 0.6 },
+        }}
+        className="bg-[url(../../public/myImg.png)] h-[12rem] w-auto bg-no-repeat bg-contain bg-center flex items-end justify-center"
+      >
         <div className="img_label text-amber-400 font-semibold text-xl p-3 rounded-4xl shadow backdrop-sepia-[.25] flex flex-wrap items-center bg-white/30 backdrop-sepia-50">
           Software Developer
         </div>
-      </div>
+      </motion.div>
 
       {/* Hero text */}
       <div className="text-center p-5 gap-4 flex flex-col items-center">
-        <h1 className="hero_h1 text-2xl md:text-1xl font-bold text-white flex items-center gap-2">
+        <motion.h1
+          initial={{ opacity: 0 }}
+          whileInView={{
+            opacity: 1,
+            transition: { duration: 1, delay: 0.6 },
+          }}
+          className="hero_h1 text-2xl md:text-1xl font-bold text-white flex items-center gap-2"
+        >
           Hi! I&apos;m
           <AnimatePresence mode="wait">
             <motion.span
@@ -63,7 +77,7 @@ export default function Hero({ Scale, Opacity }) {
               />
             </motion.span>
           </AnimatePresence>
-        </h1>
+        </motion.h1>
 
         <motion.p
           initial={{ opacity: 0 }}
