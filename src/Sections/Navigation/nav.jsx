@@ -24,7 +24,11 @@ export default function Nav() {
             textShadow: "-7px -3px 6px #ffffff",
           }}
         >
-          <Link id="logo" to="/">
+          <Link
+            id="logo"
+            to="
+          #"
+          >
             Aman
           </Link>
         </h1>
@@ -38,18 +42,21 @@ export default function Nav() {
             <a href="#work">work</a>
           </li>
           <li>
-            <a href="#education">education</a>
+            <a href="#skills">skills</a>
           </li>
           <li>
             <a href="#footer">contact</a>
           </li>
           <li>
-            <a href="#">
+            <a
+              href="https://www.linkedin.com/in/aman-rk-5059961b8/"
+              target="_blank"
+            >
               <FaLinkedin />{" "}
             </a>
           </li>
           <li>
-            <a href="#">
+            <a href="https://github.com/Amanrk7" target="_blank">
               <FaGithub />
             </a>
           </li>
@@ -79,18 +86,21 @@ top-0 `}
           <a href="#work">work</a>
         </li>
         <li>
-          <a href="#education">education</a>
+          <a href="#skills">skills</a>
         </li>
         <li>
           <a href="#footer">contact</a>
         </li>
         <li>
-          <a href="#blog">
+          <a
+            href="https://www.linkedin.com/in/aman-rk-5059961b8/"
+            target="_blank"
+          >
             <FaLinkedin />{" "}
           </a>
         </li>
         <li>
-          <a href="#blog">
+          <a href="https://github.com/Amanrk7" target="_blank">
             <FaGithub />
           </a>
         </li>
